@@ -1,0 +1,157 @@
+/* Hide Google branding (optional) */
+.goog-logo-link {
+  display: none !important;
+}
+.goog-te-gadget {
+  color: transparent !important;
+}
+.goog-te-gadget .goog-te-combo {
+  color: black !important;
+  font-size: 14px;
+  padding: 4px;
+  border-radius: 6px;
+}
+
+/* Hide "Google Translate" text completely */
+#google_translate_element .goog-te-gadget span {
+  display: none !important;
+}
+
+/* Only show the dropdown */
+#google_translate_element .goog-te-gadget {
+  font-size: 0 !important;
+}
+
+#google_translate_element .goog-te-gadget .goog-te-combo {
+  font-size: 14px !important; /* restore readable font */
+  color: black !important;
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+#google_translate_element .goog-te-combo {
+  background: white !important;   /* white background */
+  color: black !important;        /* black text */
+  border: 1px solid #ccc !important;
+  border-radius: 6px !important;
+  padding: 6px 10px !important;
+  font-size: 14px !important;
+  cursor: pointer;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background-color: #000000;
+  /* Black background */
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  height: 45px;
+  width: auto;
+}
+
+.brand-name {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffffff;
+  /* White text */
+  font-family: "Segoe UI", sans-serif;
+}
+
+.navbar-menu {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-menu li {
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.navbar-menu li a {
+  text-decoration: none;
+  color: #ffffff;
+  /* White links */
+  transition: color 0.3s ease;
+}
+
+.navbar-menu li a:hover {
+  color: #00b4d8;
+  /* Light blue on hover */
+}
+
+.navbar-menu select {
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: 1px solid #555;
+  background: #222;
+  /* Dark background for select */
+  color: #fff;
+  cursor: pointer;
+}
+
+.book-now {
+  background: #00b4d8;
+  /* Hospital blue */
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.book-now:hover {
+  background: #0077b6;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .navbar-menu {
+    gap: 15px;
+  }
+
+  .brand-name {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px 20px;
+  }
+
+  .navbar-menu {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .book-now {
+    width: 100%;
+    text-align: center;
+  }
+}

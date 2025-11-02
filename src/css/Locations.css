@@ -1,0 +1,117 @@
+/* General Page Wrapper */
+.locations-page {
+    width: 100%;
+    padding: 60px 20px;
+    background: #fff;
+    font-family: "Poppins", sans-serif;
+    color: #333;
+}
+
+/* Header Section */
+.locations-header {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 50px auto;
+}
+
+.locations-header h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+.locations-header p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #555;
+}
+
+/* Cards Section */
+.locations-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Single Card */
+.location-card {
+    background: #fff;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.location-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.location-img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.location-card:hover .location-img {
+    transform: scale(1.05);
+}
+
+/* Card Text */
+.location-text {
+    padding: 20px;
+    text-align: left;
+}
+
+.location-text h4 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #2c3e50;
+}
+
+.location-text p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+/* Read More Link */
+.read-more {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #27ae60;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.read-more:hover {
+    color: #1e8449;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .locations-cards {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .locations-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .location-text {
+        text-align: center;
+    }
+}

@@ -1,0 +1,92 @@
+.doctors-page {
+  padding: 20px 80px;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  color: #333;
+  background-color: #fafafa;
+}
+
+.doctors-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.doctors-header h2 {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+  color: #222;
+}
+
+.doctors-header p {
+  font-size: 18px;
+  line-height: 1.8;
+  max-width: 900px;
+  margin: 10px auto;
+  color: #555;
+}
+
+.doctor-card {
+  display: flex;
+  justify-content: center;
+}
+
+.doctor-row {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  flex-wrap: wrap;
+  background: #fff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.12);
+  max-width: 1100px;
+  width: 100%;
+}
+
+.doctor-col {
+  flex: 1;
+  min-width: 300px;
+}
+
+.doctor-img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.doctor-text h4 {
+  font-size: 14px;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+  color: #777;
+}
+
+.doctor-text h3 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.doctor-text p {
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.learn-more {
+  display: inline-block;
+  font-size: 15px;
+  font-weight: 500;
+  color: #333;
+  border-bottom: 2px solid #d4a017;
+  padding-bottom: 2px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.learn-more:hover {
+  color: #d4a017;
+}
